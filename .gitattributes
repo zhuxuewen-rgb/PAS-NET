@@ -1,0 +1,5 @@
+Burgers/Data/Burger_2000.mat filter=lfs diff=lfs merge=lfs -text
+"Burgers/Data/Burger_2000.mat filter=lfs diff=lfs merge=lfs -text" 
+*.mat filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
